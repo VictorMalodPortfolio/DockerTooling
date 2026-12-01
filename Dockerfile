@@ -16,7 +16,7 @@ ENV STERN_VERSION=1.35.0
 # renovate: datasource=github-releases depName=getsops/sops extractVersion=^v(?<version>.+)$
 ENV SOPS_VERSION=3.13.3
 # renovate: datasource=github-releases depName=FiloSottile/age extractVersion=^v(?<version>.+)$
-ENV AGE_VERSION=1.3.2
+ENV AGE_VERSION=1.4.0
 # renovate: datasource=github-releases depName=orhun/git-cliff extractVersion=^v(?<version>.+)$
 ENV GITCLIFF_VERSION=2.14.2
 
